@@ -1,0 +1,7 @@
+VÁLIDO 1: defina umidade = 10; mostre(umidade);
+VÁLIDO 2: defina umidade = 1; enquanto (umidade < 3) { umidade = umidade + 1; }
+VÁLIDO 3: defina chuva = 2; se (chuva == 2) { mostre(chuva); } senao { mostre(0); }
+INVÁLIDO - token: defina x = 1 @ 2;
+INVÁLIDO - sintaxe: defina x = ;
+INVÁLIDO - semântica: mostre(temperatura);
+INVÁLIDO - bloco: se (1) { mostre(1); 

@@ -1,0 +1,12 @@
+
+defina umidade = 20;
+defina limite = 25;
+mostre(umidade);
+se (umidade >= 18) {
+    mostre("umidade adequada");
+} senao {
+    mostre("regar o canteiro");
+}
+enquanto (umidade < limite) {
+    umidade = umidade + 1;
+}
